@@ -1,0 +1,21 @@
+project_id     = "your-gcp-project-id"
+project_name   = "your-project-name"
+network_name   = "your-project-name-vpc"
+network_region = "asia-east1"
+
+subnets = {
+  lb_subnet = {
+    name = "your-project-name-lb-subvpc"
+    cidr = "172.16.0.0/24"
+  },
+  fn_subnet = {
+    name = "your-project-name-fn-subvpc"
+    cidr = "172.16.1.0/24"
+  },
+  bn_subnet = {
+    name = "your-project-name-bn-subvpc"
+    cidr = "172.16.2.0/24"
+  }
+}
+
+whitelist_ip = ["[IP_ADDRESS]", "[IP_ADDRESS]", "[IP_ADDRESS]"]
